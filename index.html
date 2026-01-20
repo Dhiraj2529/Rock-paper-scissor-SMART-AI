@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="bg"></div>
+    <h1 id="heading">ROCK - PAPER - SCISSOR</h1>
+    <div id="images">
+        <img src="rock.png" alt="rock">
+        <img src="paper.png" alt="paper">
+        <img src="scissor.png" alt="scissor">
+    </div>
+    <br>
+    <div>
+        <label id="player" class="person">Player : </label>
+        <input type="text" id="playerchoice" placeholder=" type: rock/paper/scissor" autocomplete="off">
+        <button type="submit" onclick="check()" id="submitbtn">Submit</button>
+    </div>
+    <div id="output">
+        <div id="error" class="hidden"></div>
+            <div id="no-error">
+            <p id="icon"></p>
+            <br>
+            <p id="display"></p><br>
+            <p id="result"></p><br>
+            <div id="score">
+                <p id="wins">WINS <span id="wins-count" class="counts">0</span></p>
+                <p id="losses">LOSE <span id="loss-count" class="counts">0</span></p>
+               <p id="draw">DRAW <span id="draws-count" class="counts">0</span></p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
